@@ -1,0 +1,5 @@
+# asdf tool versions
+# https://asdf-vm.com/
+
+python 3.11.7
+nodejs 20.11.0
