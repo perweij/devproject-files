@@ -1,0 +1,46 @@
+# Cursor AI Editor Rules
+# Configuration for AI-assisted development with Cursor
+
+## Code Style
+- Follow PEP 8 for Python code
+- Use type hints in Python
+- Maximum line length: 88 characters (Black formatting)
+- Use meaningful variable and function names
+- Add docstrings to all public functions and classes
+
+## Best Practices
+- Write unit tests for new features
+- Keep functions small and focused
+- Avoid premature optimization
+- Use dependency injection
+- Follow SOLID principles
+
+## Testing
+- Use pytest for testing
+- Aim for high test coverage
+- Write descriptive test names
+- Test edge cases and error conditions
+
+## Documentation
+- Update README.md for user-facing changes
+- Add inline comments for complex logic
+- Keep docstrings up to date
+- Document API endpoints
+
+## Git
+- Use conventional commit messages
+- Keep commits atomic and focused
+- Write clear pull request descriptions
+- Reference issues in commits
+
+## Security
+- Never commit secrets or API keys
+- Validate all user input
+- Use environment variables for configuration
+- Follow principle of least privilege
+
+## Performance
+- Profile before optimizing
+- Use appropriate data structures
+- Consider caching when beneficial
+- Monitor database query performance

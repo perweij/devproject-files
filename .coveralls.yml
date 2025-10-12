@@ -1,0 +1,8 @@
+# Coveralls configuration
+# https://coveralls.io/
+
+service_name: github-actions
+repo_token: YOUR_COVERALLS_TOKEN
+
+# Optional: specify source files
+# src_dir: src/

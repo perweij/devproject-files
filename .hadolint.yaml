@@ -1,0 +1,16 @@
+---
+# Hadolint configuration for Dockerfile linting
+# https://github.com/hadolint/hadolint
+
+ignored:
+  # DL3008: Pin versions in apt-get install
+  # - DL3008
+  # DL3013: Pin versions in pip
+  # - DL3013
+
+trustedRegistries:
+  - docker.io
+  - gcr.io
+  - ghcr.io
+
+failure-threshold: warning

@@ -1,0 +1,7 @@
+# ShellCheck configuration
+# https://www.shellcheck.net/wiki/
+
+# Disable specific warnings
+disable=SC1090  # Can't follow non-constant source
+disable=SC2034  # Variable appears unused
+disable=SC2046  # Quote this to prevent word splitting
