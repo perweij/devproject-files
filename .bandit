@@ -1,0 +1,20 @@
+[bandit]
+# Bandit configuration file for Python security checking
+# https://bandit.readthedocs.io/
+
+# Tests to skip
+skips = B101,B601
+
+# Confidence level (LOW, MEDIUM, HIGH)
+level = MEDIUM
+
+# Paths to exclude
+exclude_dirs = /test,/tests,/.venv,/venv,/env,/build,/dist
+
+# Output format
+# Options: txt, html, json, csv, custom, screen, xml
+format = screen
+
+# Show only issues of a given severity level or higher
+# Options: LOW, MEDIUM, HIGH
+severity = MEDIUM
